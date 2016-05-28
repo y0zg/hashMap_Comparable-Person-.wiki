@@ -1,0 +1,1 @@
+https://dzone.com/articles/java-8-hashmaps-keys-and-the-comparable-interface?edition=155254&utm_source=Weekly%20Digest&utm_medium=email&utm_campaign=wd%202016-05-25
